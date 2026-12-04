@@ -1,0 +1,11 @@
+
+{
+  "app": "VibeBank",
+  "latest_version": "1.0.1",
+  "version_code": 2,
+  "minimum_version": "1.0.0",
+  "apk_url": "",
+  "sha256": "",
+  "mandatory": true,
+  "release_notes": "Первая версия системы обновлений VibeBank."
+}
