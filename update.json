@@ -1,11 +1,10 @@
-
 {
   "app": "VibeBank",
-  "latest_version": "1.0.1",
-  "version_code": 2,
+  "latest_version": "1.0.0",
+  "version_code": 1,
   "minimum_version": "1.0.0",
-  "apk_url": "",
-  "sha256": "",
+  "apk_url": "https://github.com/eldardaur220765-coder/VibeBank-Updates/releases/download/V1.0.0/VibeBank_v1.0.0.APK",
+  "sha256": "c1a1f08519a58c2c2a735f9bff3b864aab46940856affc3ba541e4622712825b",
   "mandatory": true,
-  "release_notes": "Первая версия системы обновлений VibeBank."
+  "release_notes": "Первый стабильный релиз VibeBank 1.0.0."
 }
